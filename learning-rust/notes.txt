@@ -1,0 +1,4 @@
+I want to learn rust because of the TUI's it can create
+https://github.com/fdehau/tui-rs
+
+And maybe this would be a cool thing to try to use later.
