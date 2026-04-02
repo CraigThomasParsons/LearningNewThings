@@ -100,7 +100,7 @@ Each language folder contains:
 
 ## Resources
 
-- **Boot.dev** - Python learning platform (CraigPars0061@gmail.com)
+- **Boot.dev** - Python learning platform
 - **Udemy** - Multiple Go, TypeScript, and web development courses
 - **GitHub** - Open source projects and reference implementations
 
